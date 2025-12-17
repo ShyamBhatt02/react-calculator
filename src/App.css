@@ -1,6 +1,13 @@
 .App {
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle at top left, #1e3c72, #2a5298);
+  font-family: 'Poppins', sans-serif;
 }
+
+
 
 .App-logo {
   height: 40vmin;

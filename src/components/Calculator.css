@@ -1,0 +1,26 @@
+.calc-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  padding: 25px;
+  width: 340px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.calc-title {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 600;
+  text-shadow: 0 0 6px rgba(255,255,255,0.5);
+  letter-spacing: 1px;
+}
+
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
